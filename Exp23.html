@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker Heatmap</title>
+  <link rel="stylesheet" href="Exp23.css">
+</head>
+<body>
+
+<div class="container">
+  <h1> Habit Tracker</h1>
+
+  <div class="controls">
+    <input type="date" id="dateInput">
+    <button onclick="logHabit()">Log Habit</button>
+    <button onclick="clearData()">Clear</button>
+  </div>
+
+  <h3>Calendar Heatmap</h3>
+  <div id="heatmap" class="heatmap"></div>
+
+  <h3>Insights</h3>
+  <div class="insights">
+    <p>Total Logged Days: <span id="totalDays">0</span></p>
+    <p>Current Streak: <span id="streak">0</span></p>
+    <p>Success Rate: <span id="successRate">0%</span></p>
+  </div>
+</div>
+
+<script src="Exp23.js"></script>
+</body>
+</html>
